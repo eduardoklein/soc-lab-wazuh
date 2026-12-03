@@ -1,0 +1,5 @@
+.DS_Store
+*.env
+.env
+# Never commit passwords, API tokens or raw logs with personal data
+secrets/
