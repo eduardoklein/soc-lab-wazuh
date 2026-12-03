@@ -24,10 +24,10 @@ Add a diagram or screenshot here (`evidence/architecture.png`).
 
 ## Progress
 
-- [ ] 1. Environment: Wazuh stack running in Docker ([docs/01-environment.md](docs/01-environment.md))
-- [ ] 2. Agent: macOS agent connected ([docs/02-agent.md](docs/02-agent.md))
+- [x] 1. Environment: Wazuh stack running in Docker ([docs/01-environment.md](docs/01-environment.md))
+- [x] 2. Agent: macOS agent connected ([docs/02-agent.md](docs/02-agent.md))
 - [ ] 3. Events: test events generated ([docs/03-generate-events.md](docs/03-generate-events.md))
-- [ ] 4. Investigations: 3 alerts triaged ([investigations/](investigations/))
+- [ ] 4. Investigations: 3 alerts triaged, 1 of 3 done ([01 failed sudo](investigations/01-failed-sudo.md))
 - [ ] 5. MITRE ATT&CK mapping ([docs/05-mitre-mapping.md](docs/05-mitre-mapping.md))
 - [ ] 6. Lessons learned ([docs/06-lessons-learned.md](docs/06-lessons-learned.md))
 
