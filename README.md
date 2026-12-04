@@ -2,7 +2,7 @@
 
 A small home lab where I run a SIEM (Wazuh), generate security events on my own machine, and investigate the alerts like a Tier 1 SOC analyst.
 
-> Status: in progress. Update this line and the checklist below as you finish each step.
+> Status: Finished.
 
 ## Goal
 
@@ -20,20 +20,20 @@ Show hands-on SIEM skills: deploy, collect logs, detect, triage, document, and m
         `-- Wazuh dashboard  -> https://localhost
 ```
 
-Add a diagram or screenshot here (`evidence/architecture.png`).
-
 ## Progress
 
 - [x] 1. Environment: Wazuh stack running in Docker ([docs/01-environment.md](docs/01-environment.md))
 - [x] 2. Agent: macOS agent connected ([docs/02-agent.md](docs/02-agent.md))
-- [ ] 3. Events: test events generated ([docs/03-generate-events.md](docs/03-generate-events.md))
-- [ ] 4. Investigations: 3 alerts triaged, 2 of 3 done ([01 failed sudo](investigations/01-failed-sudo.md), [02 listening ports](investigations/02-listening-ports.md))
-- [ ] 5. MITRE ATT&CK mapping ([docs/05-mitre-mapping.md](docs/05-mitre-mapping.md))
-- [ ] 6. Lessons learned ([docs/06-lessons-learned.md](docs/06-lessons-learned.md))
+- [x] 3. Events: test events generated ([docs/03-generate-events.md](docs/03-generate-events.md))
+- [x] 4. Investigations: 3 alerts triaged ([01 failed sudo](investigations/01-failed-sudo.md), [02 listening ports](investigations/02-listening-ports.md), [03 failed SSH](investigations/03-failed-ssh.md)), plus one test with no alert ([successful sudo](docs/06-lessons-learned.md))
+- [x] 5. MITRE ATT&CK mapping ([docs/05-mitre-mapping.md](docs/05-mitre-mapping.md))
+- [x] 6. Lessons learned ([docs/06-lessons-learned.md](docs/06-lessons-learned.md))
 
 ## What I learned
 
-Fill this at the end (3 to 5 bullets, in your own words).
+- I learned to read logs more carefully and to be more cautious about every piece of information that is presented to me.
+- I should not assume things that are not there for me to see. Sometimes I wrote as if the adversary had broken into our system, but, in reality, they only tried and failed to access it over SSH.
+- Details are important: for example, the alert `timestamp` is not the event time in `full_log`, and one failed login can create several log lines.
 
 ## Safety
 
