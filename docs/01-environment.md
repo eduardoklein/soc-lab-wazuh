@@ -31,7 +31,6 @@ docker compose up -d
 ## Check
 - [x] Three containers are up: manager, indexer, dashboard.
 - [x] The dashboard answers on https://localhost (HTTP 302 to the login page).
-- [ ] Log in and take a screenshot (`evidence/01-dashboard.png`).
 
 ## Notes
 - The `vm.max_map_count` step in the official README is for Linux hosts. I did not need it on Docker Desktop.

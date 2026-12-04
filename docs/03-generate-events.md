@@ -28,4 +28,7 @@ When you finish, turn Remote Login off again and note that step here.
 - Write down, for each alert, the rule ID, the level and the exact description.
 
 ## Evidence
-`evidence/03-alerts.png`
+Alert screenshots are stored in each investigation:
+- [Investigation 01: Failed sudo](../investigations/01-failed-sudo.md)
+- [Investigation 02: Listening ports](../investigations/02-listening-ports.md)
+- [Investigation 03: Failed SSH](../investigations/03-failed-ssh.md)

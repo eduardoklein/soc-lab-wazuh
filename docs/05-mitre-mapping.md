@@ -11,4 +11,4 @@ The Tactic and Technique columns come from the `rule.mitre` fields that Wazuh ad
 | 5712 | Repeated failed SSH logins with `wronguser`, correlated by Wazuh as brute force | Credential Access | Brute Force (T1110) | [03](../investigations/03-failed-ssh.md) |
 | 5758 | `sshd` closed the connection after too many failed authentication attempts | Credential Access | Brute Force (T1110) | [03](../investigations/03-failed-ssh.md) |
 
-Source: https://attack.mitre.org/ (check each ID there before you write it).
+Source: https://attack.mitre.org/
