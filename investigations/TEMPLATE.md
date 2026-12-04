@@ -1,24 +1,68 @@
 # Investigation NN: <short title>
 
-- Date:
-- Alert / rule ID:
-- Severity (your assessment: low, medium, high):
-- Status: true positive / false positive (test I ran myself)
+| Field | Value |
+|---|---|
+| Date | |
+| Analyst | |
+| Alert / rule ID | <main alert>, <related alerts> |
+| Host / agent | |
+| Severity (my assessment) | Low / Medium / High / Critical |
+| Verdict | True positive (malicious) / True positive (benign) / False positive |
+| Status | Closed / Escalated to Tier 2 |
 
-## What happened
-Two or three sentences.
+## Summary
+Two or three sentences a manager can read alone: what happened, the verdict and the decision. Mark what is an inference and what is confirmed.
+
+## Timeline
+Use the time from `full_log` (the event), not the alert `timestamp` (when the manager processed it).
+
+| Time (-0300) | Event | Source (rule ID / log) |
+|---|---|---|
+| | | |
+
+## Observables (IOCs)
+| Type | Value | Note |
+|---|---|---|
+| Source IP | | |
+| User | | |
+| Host | | |
+| Process / port / file | | |
 
 ## Evidence
-Log lines or a screenshot: `evidence/inv-NN.png`
+Raw log of alert <rule ID> (`full_log`):
 
-## Analysis
-- Who or what is involved (user, host, IP)?
+```
+<paste full_log here>
+```
+
+Screenshots:
+- [Alerts list](../evidence/inv-NN-alerts-list.png)
+- [Rule <ID> details](../evidence/inv-NN-rule-<ID>.png)
+
+## Analysis (5 Ws)
+| W | Answer |
+|---|---|
+| Who | Source user / target user, source IP |
+| What | |
+| When | |
+| Where | Host, agent ID, log source |
+| Why | |
+
 - Is it expected? Why?
 - Impact if real:
+- Severity reason: why this severity, and what would make it higher.
 
-## Action I would take
-1.
-2.
+## Response
+What I checked, and what I would do in a real case.
+
+1. Investigate:
+2. Contain (if needed):
+3. Escalate or close: the decision and the reason.
 
 ## MITRE ATT&CK
-Tactic / technique:
+| Tactic | Technique |
+|---|---|
+| | <ID>, <name> |
+
+## Open questions
+What I did not check or could not confirm.
