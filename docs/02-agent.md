@@ -39,4 +39,4 @@ The manager ports are published on `127.0.0.1`, so the agent on the same Mac rea
 Lesson: keep at least 10 GB free before you run a SIEM in Docker.
 
 ## Evidence
-`evidence/02-agent-active.png`
+- [Active agent in dashboard](../evidence/02-agent-active.png)

@@ -29,6 +29,8 @@ Show hands-on SIEM skills: deploy, collect logs, detect, triage, document, and m
 - [x] 5. MITRE ATT&CK mapping ([docs/05-mitre-mapping.md](docs/05-mitre-mapping.md))
 - [x] 6. Lessons learned ([docs/06-lessons-learned.md](docs/06-lessons-learned.md))
 
+Note: Step 4 lives in `investigations/`, so `docs/` skips from `03` to `05`.
+
 ## What I learned
 
 - I learned to read logs more carefully and to be more cautious about every piece of information that is presented to me.
