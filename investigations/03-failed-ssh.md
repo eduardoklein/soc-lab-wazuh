@@ -27,7 +27,15 @@ Screenshots:
 - [Rule 5712 details](../evidence/inv-03-rule-5712.png)
 - [Rule 5758 details](../evidence/inv-03-rule-5758.png)
 
-## Analysis
+## Analysis (5 Ws)
+| W | Answer |
+|---|---|
+| Who | Target user `wronguser` (does not exist on the host). Source IP `::1`, port 54221 |
+| What | Four failed SSH authentications (keyboard-interactive and password), then `sshd` closed the connection |
+| When | 2026-12-04, 14:11:20 to 14:11:42 (-0300) |
+| Where | Host `mac-lab` (agent 001), log source: macOS unified log, process `sshd-session[9329]` |
+| Why | Authorized lab test. I used a fake user name and wrong passwords on purpose |
+
 - Involved (user, host, IP): `wronguser`. The location was the macOS host (`mac-lab`). The IP was `::1`, meaning it came from inside the machine.
 - Is it expected? Yes, it is expected. Controlled test.
 - Impact if real: No access was gained by the adversary. No harm was done, and the connection was refused, but port 22 was open and remote access was on. We should check if this is expected.
@@ -38,4 +46,10 @@ Screenshots:
 3. Escalate if something is out of place (for example, an external IP or a successful login).
 
 ## MITRE ATT&CK
-Tactic / technique: Credential Access, Lateral Movement / T1110.001 Password Guessing, T1021.004 SSH; Credential Access / T1110 Brute Force
+- Techniques: T1110.001, Password Guessing; T1021.004, SSH (rule 5710); T1110, Brute Force (rules 5712 and 5758)
+- Tactics: Credential Access, Lateral Movement
+
+## Open questions
+- Remote Login opens port 22, but no rule 533 alert (listening ports changed) showed it. The agent runs `netstat` every 360 seconds, so I think Remote Login was on for less than one interval. Not confirmed.
+- At 14:07, rule 510 (rootcheck) reported ports 55555/tcp and 60060/udp as "hidden". I did not investigate it.
+- At 14:11:07, rule 89600 reported that `sshd-keygen-wrapper` got Full Disk Access. I think it is a side effect of turning on Remote Login. Not confirmed.
